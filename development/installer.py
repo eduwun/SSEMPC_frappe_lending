@@ -81,7 +81,7 @@ def get_args_parser():
         action="store",
         type=str,
         help="python version, default: Not Set",  # noqa: E501
-        default=None,
+        default="3.13.12",
     )
     parser.add_argument(
         "-n",
